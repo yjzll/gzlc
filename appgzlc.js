@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   var STATIC = !!window.STATIC_MODE;
-  var DATA_URL = STATIC ? "gzlc_data.json" : "/api/data";
+  var DATA_URL = STATIC ? "data.json" : "/api/data";
 
 
   var state = {
