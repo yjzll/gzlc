@@ -457,7 +457,7 @@
         //renderCrossings();
         //renderFoot();
         render();
-        render2();
+        //render2();
         // 静态页面则直接显示曲线，动态页面则不显示
         if (STATIC) {
           setStatus("静态快照 · " + ((d.meta || {}).generated_at || ""), "");
@@ -559,11 +559,11 @@
       $("mode").textContent = state.mode === "cal" ? "数据选择未使用" : "数据选择未使用";
       renderStats();
       render();
-      render2();
+      //render2();
     };
 
     window.addEventListener("resize", function () { if (state.chart) state.chart.resize(); });
-    window.addEventListener("resize", function () { if (state.chart2) state.chart2.resize(); });
+    //window.addEventListener("resize", function () { if (state.chart2) state.chart2.resize(); });
     boot();
   }
   
