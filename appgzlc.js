@@ -10,7 +10,7 @@
     mode: "cal",          // cal | core
     years: 0,             // 0 = all
     chart: null,
-    chart2: null,
+    //chart2: null,
     lastGenerated: null,
     pollTimer: null,
     buildPoll: null,
@@ -531,7 +531,7 @@
         //数据传递给各参数
         setStatus("首次构建数据中，请稍候…", "busy");
         $("progress").style.display = "block";
-        $("progress2").style.display = "block";
+        //$("progress2").style.display = "block";
         setTimeout(boot, 2500);
       } else {
         setStatus("加载失败", "err");
