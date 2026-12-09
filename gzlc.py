@@ -141,7 +141,7 @@ def main(force=False, verbose=True):
                 "sg":[round(float(v), 5) for v in gzlc_data_sg],
                 "xg":[round(float(v), 5) for v in gzlc_data_xg],
             }
-            tmp = "gzlc_data.json"
+            tmp = "data.json"
             json.dump(json_data, open(tmp, "w", encoding="utf-8"), ensure_ascii=False)
 
         print("新日期处理完成")
